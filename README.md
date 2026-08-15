@@ -1,0 +1,2 @@
+# AUTOMATED-ACADEMIC-TIMETABLE-VALIDATION-SYSTEM-FOR-DETECTING-AND-RESOLVING-SCHEDULING-CONFLICTS
+Maintaining an accurate academic timetable is essential for the smooth functioning of educational institutions. However, manually verifying timetables for scheduling conflicts is a difficult and time-consuming process. Common issues such as faculty overlaps, classroom clashes, subject conflicts, duplicate time slots, 
